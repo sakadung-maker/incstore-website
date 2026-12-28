@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="inc.store menyediakan layanan top up game, voucher game, dan produk digital dengan proses pemesanan praktis.">
+  <meta name="theme-color" content="#101b32">
+  <title>inc.store — Your Digital Needs, One Place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101b32;--navy2:#172744;--blue:#4e8cff;--cyan:#72d6e8;--ink:#172033;--muted:#68758b;--paper:#f6f8fc;--line:#e6ebf3;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{background:rgba(16,27,50,.97);color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 25px "Space Grotesk";letter-spacing:-1px}.brand span{color:var(--cyan)}
+    nav{display:flex;align-items:center;gap:28px;font-size:14px;color:#dce6f7}nav a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;background:var(--blue);color:white;font-weight:700;font-size:14px;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.28)}
+    .hero{background:radial-gradient(circle at 80% 20%,#274b7b 0,transparent 35%),linear-gradient(120deg,#101b32,#172b4d);color:#fff;padding:88px 0 94px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:54px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;letter-spacing:-1px}h1{font-size:clamp(42px,6vw,66px);margin:16px 0}h1 em{font-style:normal;color:var(--cyan)}.hero p{max-width:560px;color:#c9d5e8;font-size:17px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{font-size:12px!important;color:#aabbd4!important;margin-top:18px}
+    .visual{min-height:330px;position:relative;display:grid;place-items:center}.orb{width:270px;height:270px;border-radius:50%;background:linear-gradient(145deg,#7be2ef,#4c85ff 65%,#283f86);box-shadow:0 25px 80px #050d20aa;display:grid;place-items:center;position:relative}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #a9d9ff66;border-radius:50%;inset:-30px}.orb:after{inset:-58px}.orb strong{font:700 52px "Space Grotesk";color:#fff;letter-spacing:-4px;text-shadow:0 4px 20px #14316b88}
+    .float{position:absolute;background:#fff;color:#1b2b48;border:1px solid #e7edf7;border-radius:14px;padding:13px 16px;box-shadow:0 14px 35px #07152b44;font-weight:700;font-size:13px}.f1{top:20px;left:0}.f2{right:0;bottom:35px}.f3{left:8px;bottom:5px;color:#4774c6}
+    section{padding:78px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head .eyebrow{color:#477de0}.section-head h2{font-size:clamp(30px,4vw,42px);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 8px 28px #203b6410}.icon{width:48px;height:48px;border-radius:14px;background:#edf4ff;color:#477de0;display:grid;place-items:center;font-size:22px}.card h3{font-size:20px;margin:20px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .how{background:#fff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:24px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}.num{font:700 13px "Space Grotesk";color:#477de0}.step h3{font-size:18px;margin:12px 0 8px}.step p{font-size:14px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--navy);color:#fff;border-radius:22px;padding:32px}.about-panel h3{font-size:25px}.about-panel p{color:#c7d4e8;font-size:14px}.checks{display:grid;gap:12px;margin-top:22px}.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#e0e9f7}.check b{color:var(--cyan)}
+    .plain h2{font-size:38px;margin:12px 0}.plain p{color:var(--muted)}.contact{background:#eaf1fb}.contact-box{background:#fff;border:1px solid #dce6f4;border-radius:20px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact-box h2{font-size:30px;margin:0 0 8px}.contact-box p{color:var(--muted);margin:0}
+    footer{background:#0d172b;color:#c1cce0;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{font:700 20px "Space Grotesk";color:#fff}
+    .notice{font-size:12px;color:#8491a7;margin-top:22px}
+    @media(max-width:800px){nav{display:none}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.visual{min-height:290px}.cards,.steps{grid-template-columns:1fr}.contact-box{display:block}.contact-box .btn{margin-top:20px}.foot{display:block}.foot div+div{margin-top:10px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">inc<span>.</span>store</a><nav><a href="#layanan">Layanan</a><a href="#cara">Cara Pemesanan</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></nav><a class="btn ghost" href="#kontak">Hubungi Kami</a></div></header>
+<main>
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Digital Store • Indonesia</div><h1>Your Digital Needs,<br><em>One Place.</em></h1><p>Temukan layanan top up game, voucher game, dan kebutuhan produk digital dengan proses pemesanan yang praktis melalui inc.store.</p><div class="hero-actions"><a class="btn" href="#layanan">Jelajahi Layanan</a><a class="btn ghost" href="#cara">Cara Pemesanan</a></div><p class="hero-note">Informasi produk, harga, ketersediaan, dan estimasi proses mengikuti katalog resmi inc.store.</p></div>
+    <div class="visual"><div class="orb"><strong>inc.</strong></div><div class="float f1">⚡ Fast & Practical</div><div class="float f2">Digital Products</div><div class="float f3">Simple ordering</div></div>
+  </div></section>
+  <section id="layanan"><div class="wrap"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Layanan Digital inc.store</h2><p>Informasi kategori layanan yang tersedia. Ketersediaan produk dapat berubah sewaktu-waktu.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">🎮</div><h3>Top Up Game</h3><p>Layanan pengisian saldo atau item game untuk judul game yang tersedia di katalog inc.store.</p></article>
+      <article class="card"><div class="icon">🎟️</div><h3>Voucher Game</h3><p>Pembelian voucher digital sesuai nominal dan pilihan produk yang tersedia.</p></article>
+      <article class="card"><div class="icon">✦</div><h3>Produk Digital</h3><p>Berbagai kebutuhan digital lainnya sesuai daftar layanan resmi inc.store.</p></article>
+    </div>
+  </div></section>
+  <section class="how" id="cara"><div class="wrap"><div class="section-head"><div class="eyebrow">How it works</div><h2>Cara Pemesanan</h2><p>Ikuti alur pemesanan dan pastikan detail pesanan sudah benar sebelum melakukan pembayaran.</p></div>
+    <div class="steps">
+      <article class="step"><div class="num">STEP 01</div><h3>Pilih Produk</h3><p>Pilih game, voucher, atau produk digital dari katalog yang tersedia.</p></article>
+      <article class="step"><div class="num">STEP 02</div><h3>Periksa Pesanan</h3><p>Masukkan data yang diperlukan dan periksa kembali nominal serta detail tujuan.</p></article>
+      <article class="step"><div class="num">STEP 03</div><h3>Lakukan Pembayaran</h3><p>Ikuti instruksi pembayaran yang ditampilkan pada kanal pemesanan resmi.</p></article>
+    </div>
+  </div></section>
+  <section id="tentang"><div class="wrap about-grid">
+    <div class="plain"><div class="eyebrow">About inc.store</div><h2>Mitra digital untuk kebutuhan gaming dan produk digital.</h2><p>inc.store merupakan usaha yang berfokus pada penyediaan layanan digital, termasuk top up game dan voucher game. Kami berupaya menghadirkan proses pemesanan yang jelas, informasi produk yang transparan, serta dukungan pelanggan melalui kanal komunikasi resmi.</p></div>
+    <div class="about-panel"><h3>Komitmen Layanan</h3><p>Kenyamanan pelanggan dimulai dari informasi yang jelas dan proses transaksi yang dapat dipahami.</p><div class="checks"><div class="check"><b>✓</b><span>Informasi produk dan harga ditampilkan sebelum pembayaran.</span></div><div class="check"><b>✓</b><span>Detail pesanan perlu diperiksa pelanggan sebelum dikonfirmasi.</span></div><div class="check"><b>✓</b><span>Keluhan dapat disampaikan melalui kanal kontak resmi.</span></div></div></div>
+  </div></section>
+  <section class="contact" id="kontak"><div class="wrap"><div class="contact-box"><div><div class="eyebrow">Need assistance?</div><h2>Hubungi inc.store</h2><p>Untuk informasi produk, status pesanan, atau bantuan transaksi, silakan hubungi layanan pelanggan melalui kanal resmi tempat Anda melakukan pemesanan.</p></div><a class="btn" href="mailto:EMAIL_KONTAK">Email Customer Service</a></div><p class="notice">Catatan: Ganti EMAIL_KONTAK pada file index.html dengan alamat email layanan pelanggan yang aktif sebelum website dipublikasikan.</p></div></section>
+  <section id="kebijakan"><div class="wrap"><div class="section-head"><div class="eyebrow">Customer information</div><h2>Informasi Pelanggan</h2><p>Ketentuan transaksi, kebijakan pengembalian dana, privasi, dan syarat layanan perlu ditampilkan secara lengkap sebelum website digunakan untuk pengajuan merchant. Hubungi inc.store melalui kanal resmi untuk memperoleh informasi yang berlaku pada pesanan tertentu.</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>inc.store</strong><div>Your Digital Needs, One Place.</div></div><div>© <span id="year"></span> inc.store. All rights reserved.</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
